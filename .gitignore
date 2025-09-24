@@ -1,6 +1,14 @@
-cropsense_env/
+# Python cache files
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Virtual environment
+cropsense_env/
+env/
+venv/
+
+# OS files
 .DS_Store
+Thumbs.db
